@@ -2,7 +2,12 @@ import { useState, useEffect } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Code2, Menu, Terminal, X } from 'lucide-react'
 import { Button } from '../ui/button'
-import { NavItemsProps } from '../types/NavItemsProps'
+
+interface NavItemsProps {
+  name: string
+  href: string
+  icon: string
+}
 
 const navItems: NavItemsProps[] = [
   { name: 'Home', href: '#home', icon: '~/' },

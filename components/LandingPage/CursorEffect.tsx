@@ -1,6 +1,13 @@
 import { useEffect, useState, useRef } from 'react'
 import { motion, useMotionValue, useSpring } from 'framer-motion'
-import { ParticleProps } from '../types/ParticleProps'
+
+interface ParticleProps {
+  id: number
+  x: number
+  y: number
+  scale: number
+  opacity: number
+}
 
 export function CursorEffect() {
   const [isVisible, setIsVisible] = useState(false)

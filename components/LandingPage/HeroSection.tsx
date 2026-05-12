@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { Button } from '../ui/button'
-import { ChevronDown } from 'lucide-react'
 import Threads from './Threads'
 
 export function HeroSection() {
