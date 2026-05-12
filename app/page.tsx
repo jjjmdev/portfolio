@@ -1,12 +1,14 @@
 'use client'
 import { CursorEffect } from '@/components/LandingPage/CursorEffect'
 import { Navigation } from '@/components/LandingPage/Navigation'
+import { HeroSection } from '@/components/LandingPage/HeroSection'
 
 export default function Home() {
   return (
     <div className='min-h-screen bg-[#0a0e1a] text-slate-100 overflow-x-hidden cursor-none'>
       <CursorEffect />
       <Navigation />
+      <HeroSection />
     </div>
   )
 }
