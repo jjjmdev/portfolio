@@ -3,6 +3,7 @@ import { CursorEffect } from '@/components/LandingPage/CursorEffect'
 import { Navigation } from '@/components/LandingPage/Navigation'
 import { HeroSection } from '@/components/LandingPage/HeroSection'
 import { AboutSection } from '@/components/LandingPage/AboutSection'
+import { ProjectsSection } from '@/components/LandingPage/ProjectsSection'
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <AboutSection />
+      <ProjectsSection />
     </div>
   )
 }
