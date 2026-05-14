@@ -5,6 +5,7 @@ import { HeroSection } from '@/components/LandingPage/HeroSection'
 import { AboutSection } from '@/components/LandingPage/AboutSection'
 import { ProjectsSection } from '@/components/LandingPage/ProjectsSection'
 import { BlogSection } from '@/components/LandingPage/BlogSection'
+import { ContactSection } from '@/components/LandingPage/ContactSection'
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <AboutSection />
       <ProjectsSection />
       <BlogSection />
+      <ContactSection />
     </div>
   )
 }
