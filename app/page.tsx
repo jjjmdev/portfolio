@@ -1,4 +1,5 @@
 'use client'
+import { useEffect } from 'react'
 import { CursorEffect } from '@/components/LandingPage/CursorEffect'
 import { Navigation } from '@/components/LandingPage/Navigation'
 import { HeroSection } from '@/components/LandingPage/HeroSection'
@@ -9,6 +10,10 @@ import { ContactSection } from '@/components/LandingPage/ContactSection'
 import { Footer } from '@/components/LandingPage/Footer'
 
 export default function Home() {
+  useEffect(() => {
+    document.documentElement.classList.add('dark')
+  }, [])
+
   return (
     <div className='min-h-screen bg-[#0a0e1a] text-slate-100 overflow-x-hidden cursor-none'>
       <CursorEffect />

@@ -89,7 +89,7 @@ export function HeroSection() {
           <div className='flex gap-4 justify-center items-center flex-wrap'>
             <Button
               size='lg'
-              className='bg-linear-to-r from-cyan-500 to-blue-500 hover:from-cyan-600 hover:to-blue-600 transition-color duration-300 hover:shadow-lg hover:shadow-cyan-500/70 hover:scale-105 will-change-transform border-0'
+              className='bg-linear-to-r from-cyan-500 to-blue-500 hover:from-cyan-600 hover:to-blue-600 transition-color duration-300 hover:shadow-lg hover:shadow-cyan-500/70 hover:scale-105 will-change-transform border-0 text-white'
               onClick={() =>
                 document
                   .getElementById('projects')
@@ -102,7 +102,7 @@ export function HeroSection() {
             <Button
               size='lg'
               variant='outline'
-              className='border-slate-600 bg-transparent text-slate-200 hover:bg-slate-800/50 hover:border-violet-500 hover:text-violet-400 transition-color duration-300'
+              className='border-slate-600 text-slate-200 hover:bg-slate-800/50 hover:border-violet-500 hover:text-violet-400 transition-color duration-300'
               onClick={() =>
                 document
                   .getElementById('contact')

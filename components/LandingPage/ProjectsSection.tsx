@@ -149,7 +149,7 @@ export function ProjectsSection() {
                     <Button
                       size='sm'
                       variant='outline'
-                      className='flex-1 border-slate-600 text-slate-300 hover:bg-cyan-500/10 hover:border-cyan-500 hover:text-cyan-400 transition-all duration-300 bg-transparent'
+                      className='flex-1 border-slate-600 text-slate-300 hover:bg-cyan-500/10 hover:border-cyan-500 hover:text-cyan-400 transition-all duration-300'
                       asChild
                     >
                       <a
@@ -164,7 +164,7 @@ export function ProjectsSection() {
                     <Button
                       size='sm'
                       variant='outline'
-                      className='flex-1 border-slate-600 text-slate-300 hover:bg-violet-500/10 hover:border-violet-500 hover:text-violet-400 transition-all duration-300 bg-transparent'
+                      className='flex-1 border-slate-600 text-slate-300 hover:bg-violet-500/10 hover:border-violet-500 hover:text-violet-400 transition-all duration-300'
                       asChild
                     >
                       <a

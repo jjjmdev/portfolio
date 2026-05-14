@@ -136,7 +136,7 @@ export function BlogSection() {
           <Button
             variant='outline'
             size='lg'
-            className='border-slate-600 text-slate-300 hover:bg-blue-500/10 hover:border-blue-500 hover:text-blue-400 transition-all duration-300 bg-transparent'
+            className='border-slate-600 text-slate-300 hover:bg-blue-500/10 hover:border-blue-500 hover:text-blue-400 transition-all duration-300'
           >
             View All Articles <ArrowRight className='w-4 h-4 ml-2' />
           </Button>
